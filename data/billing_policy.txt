@@ -1,0 +1,63 @@
+BILLING POLICY — Last Updated: 2024-01-01
+
+== SUBSCRIPTION PLANS ==
+
+Free Plan
+- Price: $0 / month
+- Features: 1 000 API calls/day, community support, single user
+
+Pro Plan
+- Price: $49 / month (billed monthly) or $39 / month (billed annually)
+- Features: 50 000 API calls/day, email support (48-hour SLA), up to 5 team members
+
+Enterprise Plan
+- Price: Custom quote (contact sales@example.com)
+- Features: Unlimited API calls, dedicated account manager, 4-hour SLA, SSO, custom contracts
+
+== BILLING CYCLE ==
+
+Subscriptions renew automatically on the same day each month or year. 
+You will receive an email reminder 7 days before renewal.
+Invoices are emailed to the billing address on file within 24 hours of each charge.
+
+== PAYMENT METHODS ==
+
+Accepted: Visa, Mastercard, American Express, Discover, and bank ACH transfers (US only).
+All transactions are processed securely via Stripe. We do not store raw card numbers.
+
+== REFUND POLICY ==
+
+1. Cancellations made within 48 hours of a new subscription or renewal charge are eligible for a full refund.
+2. Cancellations made after 48 hours are non-refundable for the current billing period; the subscription will remain active until the end of the period.
+3. Partial refunds for unused days are granted at our discretion for annual plans only.
+4. To request a refund, email billing@example.com with your account email and a brief description of the issue. Refunds are processed within 5–10 business days.
+
+== DUPLICATE OR UNAUTHORIZED CHARGES ==
+
+If you believe you have been charged incorrectly:
+1. Log into your account and navigate to Billing → Invoices to verify the charge.
+2. Email billing@example.com with your invoice number and a description of the discrepancy.
+3. Our billing team will investigate within 2 business days and respond with findings.
+4. If a charge is confirmed as erroneous, a credit or refund will be issued within 5 business days.
+
+IMPORTANT: Disputed charges initiated through your bank (chargebacks) may result in immediate account suspension while the investigation is pending.
+
+== PLAN UPGRADES AND DOWNGRADES ==
+
+- Upgrades take effect immediately; you will be charged a prorated amount for the remainder of the billing period.
+- Downgrades take effect at the start of the next billing cycle; no partial refunds are issued for the current period.
+- Downgrading below your current usage limits will restrict API access until usage falls within the new plan limits.
+
+== ACCOUNT CANCELLATION ==
+
+To cancel your subscription:
+1. Go to Settings → Billing → Cancel Subscription.
+2. Confirm the cancellation. Your account will remain active until the end of the current billing period.
+3. All data is retained for 30 days post-cancellation; after that it is permanently deleted.
+4. To reactivate within the 30-day window, log in and click "Reactivate Subscription."
+
+== CONTACT ==
+
+Billing inquiries: billing@example.com
+Sales (Enterprise): sales@example.com
+Phone (Enterprise customers only): +1-800-555-0100 (Mon–Fri 9 AM – 5 PM ET)
